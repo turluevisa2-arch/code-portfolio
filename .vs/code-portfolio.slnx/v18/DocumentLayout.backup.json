@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course 1\\homevorks\\solution\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course 1\\homevorks\\solution\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\commits-rules.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:course 1\\homevorks\\solution\\commits-rules.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\commands.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -34,8 +42,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\Program.cs",
+              "RelativeDocumentMoniker": "course 1\\homevorks\\solution\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\Program.cs",
+              "RelativeToolTip": "course 1\\homevorks\\solution\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T13:58:14.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "phone.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\phone.cs",
+              "RelativeDocumentMoniker": "course 1\\homevorks\\solution\\phone.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\phone.cs",
+              "RelativeToolTip": "course 1\\homevorks\\solution\\phone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T13:58:03.381Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -54,7 +88,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "commits-rules.txt",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\commits-rules.txt",
               "RelativeDocumentMoniker": "course 1\\homevorks\\solution\\commits-rules.txt",
@@ -67,7 +101,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "commands.txt",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\solution\\commands.txt",
               "RelativeDocumentMoniker": "course 1\\homevorks\\solution\\commands.txt",
@@ -79,7 +113,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "readme.md",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\readme.md",
               "RelativeDocumentMoniker": "readme.md",
@@ -92,7 +126,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": ".gitignore",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\.gitignore",
               "RelativeDocumentMoniker": ".gitignore",
@@ -104,7 +138,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "readme.md",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\readme.md",
               "RelativeDocumentMoniker": "course 1\\homevorks\\readme.md",
@@ -116,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "task.md",
               "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\code-portfolio\\course 1\\homevorks\\task.md",
               "RelativeDocumentMoniker": "course 1\\homevorks\\task.md",
