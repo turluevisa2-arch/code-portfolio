@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("home 4; 2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdc34b4348254c32d2758e5cea32997278203d27")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36d2f573b4f7317408511901608996ce9541b939")]
 [assembly: System.Reflection.AssemblyProductAttribute("home 4; 2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("home 4; 2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

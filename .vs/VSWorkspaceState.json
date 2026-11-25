@@ -2,8 +2,9 @@
   "ExpandedNodes": [
     "",
     "\\course 1",
-    "\\course 1\\homevorks"
+    "\\course 1\\homevorks",
+    "\\course 1\\homevorks\\solution"
   ],
-  "SelectedNode": "\\course 1\\homevorks\\readme.md",
+  "SelectedNode": "\\course 1\\homevorks\\solution\\phone.cs",
   "PreviewInSolutionExplorer": false
 }
