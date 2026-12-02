@@ -3,8 +3,9 @@
     "",
     "\\course 1",
     "\\course 1\\homevorks",
-    "\\course 1\\homevorks\\solution"
+    "\\course 1\\practices",
+    "\\course 1\\practices\\solution"
   ],
-  "SelectedNode": "\\course 1\\homevorks\\solution\\phone.cs",
+  "SelectedNode": "\\course 1\\practices\\solution\\L 10.cs",
   "PreviewInSolutionExplorer": false
 }
